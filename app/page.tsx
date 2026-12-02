@@ -4,6 +4,7 @@ import SecuritySection from "../components/SecuritySection";
 import SiteFooter from "../components/SiteFooter";
 import WaitlistForm from "../components/WaitlistForm";
 import { siteUrl } from "../lib/site";
+import { keywords } from "../lib/keywords";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -30,6 +31,7 @@ const jsonLd = {
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web",
       description: "AI-powered statutory check engine for Indian Chartered Accountants. Imports Tally XML/XLSX exports, traces every transaction, and produces a ranked, explainable review queue.",
+      keywords: keywords.join(", "),
       audience: { "@type": "BusinessAudience", audienceType: "Chartered Accountant firms in India" },
       publisher: { "@id": `${siteUrl}/#organization` },
     },

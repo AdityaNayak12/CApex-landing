@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Manrope } from "next/font/google";
 import "./globals.css";
 import { siteUrl } from "../lib/site";
+import { keywords } from "../lib/keywords";
 
 const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-manrope", display: "swap" });
 const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-plex-mono", display: "swap" });
@@ -14,17 +15,7 @@ export const metadata: Metadata = {
   title: { default: title, template: "%s | CAPEX" },
   description,
   applicationName: "CAPEX",
-  keywords: [
-    "AI audit software India",
-    "audit automation for CA firms",
-    "Chartered Accountant audit tool",
-    "Tally audit software",
-    "statutory audit checks",
-    "ledger scrutiny",
-    "general ledger analytics",
-    "SA-mapped working papers",
-    "CAPEX",
-  ],
+  keywords,
   authors: [{ name: "CAPEX" }],
   creator: "CAPEX",
   publisher: "CAPEX",
